@@ -23,9 +23,6 @@ The work is usually small in diff and specific in reasoning. A typical patch of 
 is a few lines plus a regression test that fails before and passes after, in a project
 where I had to read enough of the internals first to be sure the fix is the right one.
 
-I am working toward **Google Summer of Code 2027**, aiming at the scientific Python and
-compiler organisations below.
-
 ---
 
 ### Merged upstream contributions
@@ -84,6 +81,6 @@ project repositories.
 ---
 
 <p align="center">
-  <img height="150" src="https://github-readme-stats.vercel.app/api?username=ishanrajsingh&show_icons=true&theme=github_dark&include_all_commits=true&hide_border=true&hide=issues" alt="GitHub stats">
-  <img height="150" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ishanrajsingh&layout=compact&theme=github_dark&hide_border=true&langs_count=6" alt="Top languages">
+  <img height="200" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=ishanrajsingh&theme=github_dark" alt="GitHub stats">
+  <img height="200" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=ishanrajsingh&theme=github_dark" alt="Most used languages by commit">
 </p>
