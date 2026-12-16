@@ -14,7 +14,7 @@
 
 ### About
 
-Most of my open-source work is in one area: numerical and semantic correctness in
+Most of my open source work is in one area: numerical and semantic correctness in
 libraries that other people's results depend on. Floating-point edge cases, overflow
 in gradient rules, parity reasoning in symbolic algebra, format rounding in a Fortran
 compiler, path resolution in a compiler driver.
