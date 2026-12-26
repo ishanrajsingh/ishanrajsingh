@@ -14,8 +14,6 @@
 
 I build AI applications and contribute to the open-source tools behind them. My work ranges from numerical code in machine learning libraries to LLM agents, AI security, compilers and developer tools.
 
-I am open to internships in software engineering and AI/ML.
-
 ## Highlights
 
 - **[19 merged pull requests](https://github.com/search?q=author%3Aishanrajsingh+-org%3Aopencodeiiita+-user%3Aishanrajsingh+is%3Apr+is%3Amerged&type=pullrequests) in established open-source projects**, including projects from Google and Microsoft
