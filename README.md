@@ -1,7 +1,7 @@
 <h1 align="center">Ishan Raj Singh</h1>
 
 <p align="center">
-  I fix correctness bugs in scientific computing libraries and compilers.
+  Open-source contributor working on compilers, networking tools and scientific Python
 </p>
 
 <p align="center">
@@ -10,77 +10,61 @@
   <a href="https://leetcode.com/u/GHogbw8bJn"><img src="https://img.shields.io/badge/LeetCode-FFA116?style=flat-square&logo=leetcode&logoColor=black" alt="LeetCode"></a>
 </p>
 
----
+## About
 
-### About
+I am a B.Tech Computer Science (AI/ML) student at Amity University Noida, graduating in 2029.
 
-Most of my open-source work is in one area: numerical and semantic correctness in
-libraries that other people's results depend on. Floating-point edge cases, overflow
-in gradient rules, parity reasoning in symbolic algebra, format rounding in a Fortran
-compiler, path resolution in a compiler driver.
+I contribute to open-source projects, mainly [P4](https://github.com/p4lang), a language for programming network devices, and [QuTiP](https://github.com/qutip/qutip), a Python toolbox for quantum physics. Right now I am working on the eBPF back end of the P4 compiler.
 
-The work is usually small in diff and specific in reasoning. A typical patch of mine
-is a few lines plus a regression test that fails before and passes after, in a project
-where I had to read enough of the internals first to be sure the fix is the right one.
+## Highlights
 
----
+- **Rank 1 in OpenCode '25**, the month-long open-source event by GeekHaven, IIIT Allahabad, with [about 200 merged pull requests](https://github.com/search?q=author%3Aishanrajsingh+org%3Aopencodeiiita+is%3Apr+is%3Amerged&type=pullrequests) across more than 25 repositories
+- **[19 merged pull requests](https://github.com/search?q=author%3Aishanrajsingh+-org%3Aopencodeiiita+-user%3Aishanrajsingh+is%3Apr+is%3Amerged&type=pullrequests) in established open-source projects**, including P4, QuTiP, JAX, Matplotlib and SymPy
 
-### Merged upstream contributions
+## Merged contributions
 
-| Project | Contribution |
+| Project | Contributions |
 |---|---|
-| **SymPy** | [#31668](https://github.com/sympy/sympy/pull/31668) — use the loop variable in `get_subset_from_bits` |
-| **Matplotlib** | [#32738](https://github.com/matplotlib/matplotlib/pull/32738) — fix `ScalarMappable.get_clim` on a plain `ScalarMappable` |
-| **JAX** | [#43293](https://github.com/jax-ml/jax/pull/43293) — keep the `rsqrt` tangent from leaving the float16 range |
-| **JAX** | [#43260](https://github.com/jax-ml/jax/pull/43260) — keep the `xlogy` and `xlog1py` pullbacks from overflowing |
-| **Microsoft Agent Framework** | [#1890](https://github.com/microsoft/agent-framework/pull/1890) — prevent duplicate MCP tools and prompts |
-| **Google Magika** | [#1167](https://github.com/google/magika/pull/1167) — fix the rustdoc nightly build |
+| **P4 compiler** | Accept relative paths to back-end binaries ([#6068](https://github.com/p4lang/p4c/pull/6068)), check the execute bit when looking up binaries ([#6070](https://github.com/p4lang/p4c/pull/6070)) |
+| **P4 packet test framework** | ICMPv6 checksum ([#303](https://github.com/p4lang/ptf/pull/303)), packet masks ([#304](https://github.com/p4lang/ptf/pull/304)), TCP flag parsing ([#307](https://github.com/p4lang/ptf/pull/307)) and UDP ports ([#312](https://github.com/p4lang/ptf/pull/312)) in `bf_pktpy` |
+| **P4 software switch** | Fix a `table_modify` crash ([#1528](https://github.com/p4lang/behavioral-model/pull/1528)) and reject out-of-range values ([#1538](https://github.com/p4lang/behavioral-model/pull/1538)) in the command line tool |
+| **QuTiP** | Tolerance for `isdiag` ([#3159](https://github.com/qutip/qutip/pull/3159)), relative target tolerance ([#3160](https://github.com/qutip/qutip/pull/3160)), `matmul_dag` for two Dia matrices ([#3162](https://github.com/qutip/qutip/pull/3162)) |
+| **JAX** | Prevent overflow in the gradients of `xlogy` and `xlog1py` ([#43260](https://github.com/jax-ml/jax/pull/43260)), keep the `rsqrt` tangent in the float16 range ([#43293](https://github.com/jax-ml/jax/pull/43293)) |
+| **Matplotlib** | Fix `get_clim` on a plain `ScalarMappable` ([#32738](https://github.com/matplotlib/matplotlib/pull/32738)) |
+| **SymPy** | Fix `get_subset_from_bitstring` ([#31668](https://github.com/sympy/sympy/pull/31668)) |
+| **pvlib** | Fix a division by zero in `masking_angle_passias` ([#3009](https://github.com/pvlib/pvlib-python/pull/3009)) |
+| **OneBusAway** | Correct interpolated stop times in `go-gtfs` ([#248](https://github.com/OneBusAway/go-gtfs/pull/248)) |
+| **Microsoft Agent Framework** | Prevent duplicate MCP tools and prompts ([#1890](https://github.com/microsoft/agent-framework/pull/1890)) |
+| **Google Magika** | Fix the rustdoc nightly build ([#1167](https://github.com/google/magika/pull/1167)) |
 
-### Currently in review
+## In review
 
-Open pull requests across upstream projects:
+- **P4 compiler:** a P4 port of the xdp-filter firewall ([#6286](https://github.com/p4lang/p4c/pull/6286)), and a faster path from eBPF programs to the Linux kernel ([#6287](https://github.com/p4lang/p4c/pull/6287))
+- **QuTiP:** partial trace of kets with subsystems of size 1 ([#3227](https://github.com/qutip/qutip/pull/3227)), cached flags in matrix functions ([#3228](https://github.com/qutip/qutip/pull/3228))
+- **gprMax:** rough surfaces on minus faces ([#1179](https://github.com/gprMax/gprMax/pull/1179))
 
-- **LFortran** — F-editing rounding from the exact scaled product ([#20011](https://github.com/lfortran/lfortran/pull/20011), [#20012](https://github.com/lfortran/lfortran/pull/20012)), inline comments on OpenMP directive lines ([#20354](https://github.com/lfortran/lfortran/pull/20354)), logical-kind masks in reduction intrinsics ([#20387](https://github.com/lfortran/lfortran/pull/20387)), default integer from `trailz`/`leadz` ([#20388](https://github.com/lfortran/lfortran/pull/20388)), `transfer` of an empty character source ([#20209](https://github.com/lfortran/lfortran/pull/20209))
-- **SymPy** — Pauli powers of unknown parity ([#31666](https://github.com/sympy/sympy/pull/31666)), `Pow` postprocessors returning `None` ([#31667](https://github.com/sympy/sympy/pull/31667)), `Prefix.__truediv__` ([#31638](https://github.com/sympy/sympy/pull/31638))
-- **P4 Compiler** — relative paths to backend binaries ([#6068](https://github.com/p4lang/p4c/pull/6068)), execute-bit check in the driver's `PATH` lookup ([#6070](https://github.com/p4lang/p4c/pull/6070))
-- **SciPy** — upper-tail summation in the noncentral hypergeometric distribution ([#27081](https://github.com/scipy/scipy/pull/27081))
-- **JAX** — complex operands in `dot_general` ([#43263](https://github.com/jax-ml/jax/pull/43263)), `hypot` in the `atan` JVP rule ([#43294](https://github.com/jax-ml/jax/pull/43294))
-- **Matplotlib** — `pcolormesh` with RGB(A) data and a 2D alpha array ([#32736](https://github.com/matplotlib/matplotlib/pull/32736))
-- **PyMC** — batched precision `MvNormal` logp ([#8705](https://github.com/pymc-devs/pymc/pull/8705))
-- **scikit-bio** — Newick label quoting ([#2727](https://github.com/scikit-bio/scikit-bio/pull/2727))
-- Also: [markitdown](https://github.com/microsoft/markitdown/pull/2999), [fortls](https://github.com/fortran-lang/fortls/pull/579), [gemini-cli](https://github.com/google-gemini/gemini-cli/pull/30686), [python-aiplatform](https://github.com/googleapis/python-aiplatform/pull/7349), [qlib](https://github.com/microsoft/qlib/pull/2024), [Meridian](https://github.com/google/meridian/pull/1056)
+[All open pull requests](https://github.com/search?q=author%3Aishanrajsingh+is%3Apr+is%3Aopen&type=pullrequests)
 
-I also had **200 pull requests merged** during OpenCode IIITA, across roughly twenty
-project repositories.
+## Projects
 
----
+| Project | Description | Built with |
+|---|---|---|
+| [**Kintsugi**](https://github.com/ishanrajsingh/kintsugi) | Agent that recovers failed payments by choosing the action with the highest expected value. Made for the Razorpay AI Buildathon 2026. | Python |
+| [**Data Sentry**](https://github.com/ishanrajsingh/data-sentry-company-demo) | Prototype of an AI security gateway that checks prompts, retrieval and model responses. [Live demo](https://frontend-xi-lac-99.vercel.app) | Python |
+| [**Campus Feud**](https://github.com/ishanrajsingh/Campus-Feud) | Real-time game show for college events, synchronized across several devices. [Live demo](https://campus-feud.vercel.app) | TypeScript, React, Firebase |
+| [**AI Code Debugger**](https://github.com/ishanrajsingh/AI-Code-Debugger-Extension) | Chrome extension that finds errors in copied code and suggests fixes. | Python, Gemini API |
 
-### Projects
-
-| Project | What it is |
-|---|---|
-| [**kintsugi**](https://github.com/ishanrajsingh/kintsugi) | An expected-value agent for recovering failed payments |
-| [**AI Code Debugger**](https://github.com/ishanrajsingh/AI-Code-Debugger-Extension) | A Chrome extension that explains and debugs code in the browser |
-| [**data-sentry**](https://github.com/ishanrajsingh/data-sentry-company-demo) | Prototype AI security gateway for inspecting model traffic |
-| [**Campus Feud**](https://github.com/ishanrajsingh/Campus-Feud) | Real-time multi-device game show, built in TypeScript |
-
----
-
-### Tools I work in
+## Tools
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 ![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat-square&logo=cplusplus&logoColor=white)
 ![C](https://img.shields.io/badge/C-A8B9CC?style=flat-square&logo=c&logoColor=black)
-![Fortran](https://img.shields.io/badge/Fortran-734F96?style=flat-square&logo=fortran&logoColor=white)
+![P4](https://img.shields.io/badge/P4-5C2D91?style=flat-square)
+![eBPF](https://img.shields.io/badge/eBPF-F2A900?style=flat-square&logo=ebpf&logoColor=black)
+![Go](https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
 ![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
 ![pytest](https://img.shields.io/badge/pytest-0A9EDC?style=flat-square&logo=pytest&logoColor=white)
 ![CMake](https://img.shields.io/badge/CMake-064F8C?style=flat-square&logo=cmake&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-
----
-
-<p align="center">
-  <img height="200" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=ishanrajsingh&theme=github_dark" alt="GitHub stats">
-  <img height="200" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=ishanrajsingh&theme=github_dark" alt="Most used languages by commit">
-</p>
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
