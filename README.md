@@ -1,7 +1,7 @@
 <h1 align="center">Ishan Raj Singh</h1>
 
 <p align="center">
-  AI/ML and open-source developer
+  Software developer working on AI, machine learning and open source
 </p>
 
 <p align="center">
